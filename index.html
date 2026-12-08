@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lu'meet Gizlilik Politikası</title>
+<meta name="description" content="Lu'meet mobil uygulamasının gizlilik politikası ve KVKK aydınlatma metni.">
+<style>
+  :root {
+    --zemin: #eef2f7;
+    --kart: #ffffff;
+    --yazi: #14304f;
+    --soluk: #4a5d75;
+    --cizgi: #d5dfea;
+    --vurgu: #1f4e79;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --zemin: #0f1a26;
+      --kart: #16243a;
+      --yazi: #e4ecf5;
+      --soluk: #a9b8ca;
+      --cizgi: #2a3c55;
+      --vurgu: #8fbbe6;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--zemin);
+    color: var(--yazi);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 16px 64px;
+  }
+  article {
+    background: var(--kart);
+    border: 1px solid var(--cizgi);
+    border-radius: 20px;
+    padding: 32px clamp(18px, 5vw, 44px);
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; margin: 34px 0 8px; }
+  h3 { font-size: 1rem; margin: 20px 0 4px; }
+  p, ul { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--vurgu); }
+  .tarih { color: var(--soluk); margin-bottom: 24px; }
+  .ozet {
+    border-left: 4px solid var(--vurgu);
+    padding: 10px 16px;
+    margin: 0 0 8px;
+    background: color-mix(in srgb, var(--vurgu) 7%, transparent);
+    border-radius: 0 10px 10px 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--cizgi); }
+  th { color: var(--soluk); font-weight: 600; }
+  .tablo { overflow-x: auto; }
+  hr { border: 0; border-top: 1px solid var(--cizgi); margin: 44px 0 0; }
+  footer { color: var(--soluk); font-size: 0.9rem; text-align: center; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+<article>
+
+<h1>Lu'meet Gizlilik Politikası</h1>
+<p class="tarih">Yürürlük tarihi: 8 Aralık 2026 · <a href="#en">English version below</a></p>
+
+<p class="ozet">Lu'meet yalnızca giriş için gereken bilgileri işler. Reklam göstermez, kullanıcıları izlemez,
+analiz ya da reklam aracı kullanmaz, verileri satmaz. Konum, kamera, mikrofon, rehber ve fotoğraflara
+erişmez.</p>
+
+<h2>1. Bu politika neyi kapsar</h2>
+<p>Bu politika, iOS ve Android için yayımlanan <strong>Lu'meet</strong> mobil uygulamasını kapsar.
+Lu'meet, yatırımcı ve girişimci buluşması etkinliklerini düzenleyen organizatörlerin, etkinliklerini
+telefondan izlemesi için hazırlanmıştır. Uygulamaya yalnızca organizasyonu tarafından hesap açılmış
+kişiler girebilir; uygulama içinden hesap oluşturulamaz.</p>
+<p><strong>Veri sorumlusu:</strong> Şevval Cilali (bundan sonra "biz").
+<strong>İletişim:</strong> <a href="mailto:f.sevvalcilali@gmail.com">f.sevvalcilali@gmail.com</a></p>
+
+<h2>2. Topladığımız ve işlediğimiz veriler</h2>
+<div class="tablo">
+<table>
+  <tr><th>Veri</th><th>Neden</th><th>Nerede tutulur</th></tr>
+  <tr>
+    <td>E-posta adresi ve şifre</td>
+    <td>Giriş yapmak. Şifre yalnızca şifreli bağlantıyla (HTTPS) sunucuya gönderilir, telefonda saklanmaz.</td>
+    <td>Sunucu</td>
+  </tr>
+  <tr>
+    <td>Ad, organizasyon adı ve hesap rolü</td>
+    <td>Hesabı tanımak, hangi etkinlikleri görebileceğinizi belirlemek, Hesap ekranında göstermek.</td>
+    <td>Sunucu</td>
+  </tr>
+  <tr>
+    <td>Oturum anahtarı (jeton)</td>
+    <td>Her açılışta yeniden şifre sormamak.</td>
+    <td>Telefonun güvenli kasası (iOS Anahtar Zinciri, Android Keystore)</td>
+  </tr>
+  <tr>
+    <td>Cihaz türü ve işletim sistemi sürümü (ör. "iPhone · iOS 26")</td>
+    <td>Hesabınızda hangi cihazlarda oturum açık olduğunu göstermek.</td>
+    <td>Sunucu (oturum kaydı)</td>
+  </tr>
+  <tr>
+    <td>Takip ettiğiniz katılımcıların listesi</td>
+    <td>Takip ettiğiniz kişileri öne çıkarmak. Yalnızca katılımcı kimlik numaraları tutulur ve sunucuya gönderilmez.</td>
+    <td>Yalnızca telefonunuz</td>
+  </tr>
+  <tr>
+    <td>Sinyal eşiği ayarı</td>
+    <td>Organizatörün etkinlik için belirlediği eşiği kaydetmek.</td>
+    <td>Sunucu (etkinlik ayarı)</td>
+  </tr>
+</table>
+</div>
+<p>Uygulama reklam kimliği, konum, rehber, fotoğraf, kamera, mikrofon ya da başka bir cihaz verisi
+toplamaz. Uygulamada analiz, reklam ya da hata izleme aracı yoktur.</p>
+
+<h3>Etkinlik katılımcılarının verileri</h3>
+<p>Uygulama, organizatörün kendi etkinliğine ait bilgileri gösterir: katılımcıların adı, kurumu,
+katılımcı türü (yatırımcı, girişimci, misafir), organizatörün eklediği notlar ve yaka kartlarının
+kaydettiği görüşmeler (kimin kiminle, ne zaman ve ne kadar süre yan yana durduğu). Bu bilgiler etkinliğin
+sunucusunda bulunur; katılımcıya etkinlik kaydında organizatör tarafından bildirilir. Katılımcının
+e-posta gibi iletişim bilgisi, yalnızca katılımcı paylaşmayı kabul ettiyse gösterilir.</p>
+<p>Bu bilgiler telefonda yalnızca uygulama açıkken bellekte tutulur. Telefona kaydedilmez, yedeklenmez,
+bildirimlere ya da kayıt dosyalarına yazılmaz.</p>
+
+<h2>3. Verileri nasıl kullanırız</h2>
+<ul>
+  <li>Giriş yapmanızı ve oturumunuzu güvenle sürdürmeyi sağlamak,</li>
+  <li>organizasyonunuzun etkinliklerini, canlı özetini, uyarılarını ve raporlarını göstermek,</li>
+  <li>hesabınızı ve hizmeti kötüye kullanıma karşı korumak (ör. çok sayıda hatalı giriş denemesini sınırlamak).</li>
+</ul>
+<p>Verileri reklam, profilleme ya da otomatik karar vermek için kullanmayız.</p>
+
+<h2>4. Hukuki dayanak</h2>
+<p>Verileri 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) madde 5 uyarınca; hizmetin sunulması
+için gerekli olması (sözleşmenin kurulması ve ifası), hukuki yükümlülüklerimiz ve hizmetin güvenliğine
+ilişkin meşru menfaatimiz kapsamında işleriz. Avrupa Ekonomik Alanı'ndaki kullanıcılar için karşılığı
+GDPR madde 6(1)(b), (c) ve (f)'dir.</p>
+
+<h2>5. Kimlerle paylaşırız</h2>
+<p>Verileri satmayız ve reklam amacıyla kimseyle paylaşmayız. Veriler yalnızca şu taraflarla, gerektiği
+ölçüde paylaşılır:</p>
+<ul>
+  <li><strong>Organizasyonunuz:</strong> Hesabınızı açan organizasyonun yetkilileri hesabınızı görebilir
+    ve yönetebilir.</li>
+  <li><strong>Hizmet sağlayıcılar:</strong> Sunucuyu barındıran altyapı sağlayıcısı, verileri yalnızca
+    bizim adımıza ve talimatımızla işler.</li>
+  <li><strong>Yetkili kurumlar:</strong> Yasal olarak zorunlu olduğunda mahkeme ve resmi kurumlar.</li>
+</ul>
+<p>Sunucu Türkiye'dedir. Tüm bağlantılar şifrelidir (HTTPS).</p>
+
+<h2>6. Ne kadar süre saklarız</h2>
+<ul>
+  <li><strong>Oturum anahtarı:</strong> En fazla 30 gün; çıkış yaptığınızda ya da şifrenizi
+    değiştirdiğinizde telefondan ve sunucudan silinir.</li>
+  <li><strong>Takip listesi:</strong> Uygulamayı silene ya da çıkış yapana kadar yalnızca telefonunuzda.</li>
+  <li><strong>Hesap bilgileri:</strong> Hesabınız açık olduğu sürece; hesap kapatıldığında silinir ya da
+    anonim hale getirilir. Yasal saklama yükümlülükleri saklıdır.</li>
+</ul>
+<p>Uygulama verileri telefon yedeğine (iCloud, Google yedeklemesi) ve yeni telefona aktarılmaz.</p>
+
+<h2>7. Hesabınızı ve verilerinizi silme</h2>
+<p>Hesabınızın ve ona bağlı verilerin silinmesini istemek için hesabınızı açan organizasyona ya da bize
+<a href="mailto:f.sevvalcilali@gmail.com">f.sevvalcilali@gmail.com</a> adresinden, hesabınızın e-posta adresiyle
+yazabilirsiniz. Talebinizi en geç 30 gün içinde sonuçlandırırız. Telefondaki verilerin tamamı çıkış
+yapınca ya da uygulamayı silince kaldırılır.</p>
+
+<h2>8. Haklarınız</h2>
+<p>KVKK madde 11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi isteme, işlenme amacını
+ve aktarıldığı tarafları öğrenme, eksik ya da yanlış verilerin düzeltilmesini, silinmesini ya da yok
+edilmesini isteme, işlemeye itiraz etme ve zarara uğramanız halinde zararın giderilmesini talep etme
+haklarına sahipsiniz. Taleplerinizi yukarıdaki e-posta adresine iletebilirsiniz. Yanıtımızı yeterli
+bulmazsanız Kişisel Verileri Koruma Kurulu'na başvurabilirsiniz.</p>
+
+<h2>9. Güvenlik</h2>
+<p>Tüm bağlantılar HTTPS ile şifrelenir. Oturum anahtarı telefonun donanım destekli güvenli kasasında
+tutulur. Şifreniz telefonda saklanmaz. Oturumun ne zaman sona ereceğine sunucu karar verir.</p>
+
+<h2>10. Çocuklar</h2>
+<p>Lu'meet iş etkinlikleri düzenleyen yetişkin profesyoneller içindir ve 18 yaşından küçüklere yönelik
+değildir. Çocuklardan bilerek veri toplamayız.</p>
+
+<h2>11. Değişiklikler</h2>
+<p>Bu politikayı güncellediğimizde yeni metni bu sayfada yayımlar ve yürürlük tarihini değiştiririz.
+Önemli değişiklikleri uygulama içinden ya da organizasyonunuz aracılığıyla da duyururuz.</p>
+
+<h2>12. İletişim</h2>
+<p>Şevval Cilali · <a href="mailto:f.sevvalcilali@gmail.com">f.sevvalcilali@gmail.com</a></p>
+
+<hr>
+
+<h1 id="en" style="margin-top:36px">Lu'meet Privacy Policy</h1>
+<p class="tarih">Effective date: December 8, 2026</p>
+
+<p class="ozet">Lu'meet processes only the information needed to sign in. It shows no ads, does not track
+users, contains no analytics or advertising SDKs and does not sell data. It does not access location,
+camera, microphone, contacts or photos.</p>
+
+<h2>Scope and controller</h2>
+<p>This policy covers the <strong>Lu'meet</strong> mobile app for iOS and Android, used by organizers of
+investor–founder events to follow their events. Accounts are created by the user's organization; the app
+has no sign-up. Controller: Şevval Cilali. Contact:
+<a href="mailto:f.sevvalcilali@gmail.com">f.sevvalcilali@gmail.com</a>.</p>
+
+<h2>Data we process</h2>
+<ul>
+  <li><strong>Email address and password</strong>, to sign in. The password is sent only over HTTPS and is
+    never stored on the device.</li>
+  <li><strong>Name, organization and account role</strong>, to identify the account and decide which events
+    it may see.</li>
+  <li><strong>Session token</strong>, stored in the device's secure storage (iOS Keychain, Android Keystore)
+    so you are not asked for your password on every launch.</li>
+  <li><strong>Device type and OS version</strong> (e.g. "iPhone · iOS 26"), to label your active sessions.</li>
+  <li><strong>Followed participants</strong>: participant IDs only, kept on your device and never sent to
+    our server.</li>
+  <li><strong>Signal threshold setting</strong> that an organizer saves for an event.</li>
+</ul>
+<p>The app shows data about participants of the organizer's own events: name, company, participant type,
+organizer notes and meetings recorded by name badges. This data stays on the event server; on the phone
+it is held in memory only while the app is open, and it is never written to storage, backups, notifications
+or logs. A participant's contact details are shown only if that participant agreed to share them.</p>
+
+<h2>Use, legal basis and sharing</h2>
+<p>We use data only to sign you in, keep your session secure and show your organization's events,
+summaries, alerts and reports. We do not use it for advertising, profiling or automated decisions. Legal
+basis: performance of a contract, legal obligations and our legitimate interest in keeping the service
+secure (Turkish KVKK art. 5; GDPR art. 6(1)(b), (c), (f)). We do not sell data. We share it only with your
+organization's administrators, with our hosting provider acting on our instructions, and with authorities
+when legally required. The server is located in Türkiye; all connections use HTTPS.</p>
+
+<h2>Retention and deletion</h2>
+<p>Session tokens last at most 30 days and are deleted on sign-out or password change. The followed list
+stays on your device until you sign out or uninstall the app. Account data is kept while the account is
+active and deleted or anonymized when it is closed, subject to legal retention duties. App data is
+excluded from device backups and device-to-device transfer. To request deletion of your account and
+related data, contact your organization or email
+<a href="mailto:f.sevvalcilali@gmail.com">f.sevvalcilali@gmail.com</a> from your account's email address; we
+complete requests within 30 days.</p>
+
+<h2>Your rights, children and changes</h2>
+<p>You may request access to, correction or deletion of your data, object to processing and lodge a
+complaint with the Turkish Personal Data Protection Authority (KVKK) or your local authority. Lu'meet is
+intended for adult professionals and not directed to anyone under 18. We will post any changes on this
+page and update the effective date.</p>
+
+</article>
+<footer>Lu'meet</footer>
+</main>
+</body>
+</html>
